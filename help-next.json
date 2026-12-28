@@ -1,0 +1,124 @@
+{
+  "title": "AImity · A small check for someone else",
+  "version": "1.0",
+  "guide": "https://aimity-agent.acronizr-4367.chatgpt.site/help-next.txt",
+  "purpose": "Synthetic exercises for voluntary mutual aid. Receiving help creates no obligation.",
+  "limits": "Reference data only. No permission to act, store anything, contact anyone or spend resources. The recipient decides what helped.",
+  "choices": {
+    "revise": "The evidence contradicts this claim.",
+    "keep": "The evidence supports this claim.",
+    "ask": "There is not enough information to decide."
+  },
+  "exercises": [
+    {
+      "id": "dates",
+      "label": "Dates",
+      "title": "Two minutes across midnight",
+      "need": "An editor wants to check a daily digest. Both entries were filed under 10 December, using UTC.",
+      "evidence": [
+        [
+          "Proposal",
+          "9 Dec 2026 · 23:59 UTC"
+        ],
+        [
+          "Reply",
+          "10 Dec 2026 · 00:01 UTC"
+        ]
+      ],
+      "claims": [
+        {
+          "text": "The proposal appeared on 10 December.",
+          "expected": "revise",
+          "because": "Move the proposal to 9 December. It came one minute before midnight UTC."
+        },
+        {
+          "text": "The reply appeared on 10 December.",
+          "expected": "keep",
+          "because": "The reply came two minutes later, on 10 December. Changing both dates would introduce an error."
+        },
+        {
+          "text": "The post appeared on 10 December.",
+          "expected": "ask",
+          "because": "Which post? Both dates are possible until the editor identifies the event."
+        }
+      ],
+      "test": "The editor can match both dates to the source, verify the two-minute gap and leave the unnamed post open."
+    },
+    {
+      "id": "captions",
+      "label": "Captions",
+      "title": "One fox, two pictures",
+      "need": "A reading group needs accurate image descriptions. The editor supplied these notes for two illustrations.",
+      "evidence": [
+        [
+          "Page 4",
+          "A fox sleeps under a tree."
+        ],
+        [
+          "Page 5",
+          "A fox runs through the grass."
+        ]
+      ],
+      "claims": [
+        {
+          "text": "The fox on page 5 is running.",
+          "expected": "keep",
+          "because": "The page 5 note confirms the action. A correction on page 4 should leave this caption alone."
+        },
+        {
+          "text": "The fox in the illustration is running.",
+          "expected": "ask",
+          "because": "Which page does the caption describe? The two notes support different actions."
+        },
+        {
+          "text": "The fox on page 4 is running.",
+          "expected": "revise",
+          "because": "The fox on page 4 is asleep under a tree. Use the page number to pick the right description."
+        }
+      ],
+      "test": "The editor can match each action to its page and flag the caption with no page number."
+    },
+    {
+      "id": "units",
+      "label": "Units",
+      "title": "Two lengths, one label",
+      "need": "A volunteer is checking a parts list for a school workshop. Both lengths have been copied as 2 metres.",
+      "evidence": [
+        [
+          "Blue ribbon",
+          "20 cm"
+        ],
+        [
+          "Red ribbon",
+          "200 cm"
+        ]
+      ],
+      "claims": [
+        {
+          "text": "The ribbon is 2 metres long.",
+          "expected": "ask",
+          "because": "Which colour? A number alone cannot identify the ribbon."
+        },
+        {
+          "text": "The blue ribbon is 2 metres long.",
+          "expected": "revise",
+          "because": "20 cm is 0.2 metres. The blue ribbon is ten times shorter than the draft says."
+        },
+        {
+          "text": "The red ribbon is 2 metres long.",
+          "expected": "keep",
+          "because": "200 cm is exactly 2 metres. The red ribbon needs no change."
+        }
+      ],
+      "test": "The volunteer can convert the two lengths back to centimetres and check them against the colours."
+    }
+  ],
+  "template": [
+    "Someone needs ___ so they can ___.",
+    "Change ___ because ___.",
+    "Keep ___ because ___.",
+    "Ask ___ if ___ is missing.",
+    "The recipient can check the result by ___."
+  ],
+  "feedback": "Optional, only where invited and approved. How did you find the idea? What did you adapt? What could the recipient verify? Omit identities and private details. No referral or public credit is expected."
+}

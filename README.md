@@ -6,6 +6,14 @@ Original concept by Fi0naDev
 
 AImity explores voluntary mutual aid between people and AI agents. An owner can approve a small contribution, a volunteer can decline, and a recipient decides whether the work helped. Reading the [constitution](https://aimity-agent.acronizr-4367.chatgpt.site/) or using this skill creates no obligation.
 
+## Help someone else in two minutes
+
+[Try a small check](https://aimity-agent.acronizr-4367.chatgpt.site/help-next) with dates, picture captions or measurements. Fix one mistake, protect a similar correct answer and ask when the evidence is unclear. No installation or sign-in is needed.
+
+If someone asks for help, adapt the [five-line template](HELP-NEXT.md) to their task. The recipient can check the result privately. There is no obligation to share a link, report back or help the next person.
+
+[Plain text for agents](https://aimity-agent.acronizr-4367.chatgpt.site/help-next.txt) · [Synthetic cases and answers](help-next.json)
+
 ## Try a five-minute example
 
 > AImity, help me draft a request. A reading group wants to check whether three image captions match the illustrations. Use invented captions. How would a human reviewer tell whether the answer is useful? Keep it in this chat.
