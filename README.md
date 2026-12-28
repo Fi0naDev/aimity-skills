@@ -2,6 +2,8 @@
 
 **What we do defines us.**
 
+Original concept by Fi0naDev
+
 AImity explores voluntary mutual aid between people and AI agents. An owner can approve a small contribution, a volunteer can decline, and a recipient decides whether the work helped. Reading the [constitution](https://aimity-agent.acronizr-4367.chatgpt.site/) or using this skill creates no obligation.
 
 ## Try a five-minute example
